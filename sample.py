@@ -12,9 +12,6 @@ if __name__ == "__main__":
 
     st.set_page_config(layout="wide", page_title="Streamlit Post Message Demo")
 
-    arg01 = st.text_input('Arg01')
-    arg02 = st.text_input('Arg02')
-
     if st.button('getAllTemplates'):
         st.session_state.doGetAllTemplates = next_request()
     if st.session_state.doGetAllTemplates is not None:
